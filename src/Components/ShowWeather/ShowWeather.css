@@ -1,0 +1,56 @@
+.show_weather_container{
+    width: 65%;
+    margin-top: 30px;
+}
+.weather_search_section{
+    padding: 10px;
+}
+.search_country{
+    width: 80%;
+    margin: 3px;
+    height: 40px;
+    border-radius: 20px;
+    padding: 10px;
+    background-color: rgb(32 43 59);
+    border: none;
+    outline: none;
+    color: white;
+}
+.search_btn{
+    width: 60px;
+    height: 40px;
+    position: relative;
+    right: 50px;
+    top: 3px;
+    border-radius: 0 20px 20px 0;
+}
+.search_btn:focus{
+    box-shadow: none;
+}
+.show_weather{
+    margin: 20px;
+    padding: 15px;
+}
+.city_title{
+    font-size: 60px;
+    text-transform: capitalize;
+    font-weight: 300;
+}
+.rain_forecast{
+    font-size: 12px;
+}
+.show_temp{
+    margin-top: 25px;
+    font-size: 60px;
+    font-weight: bold;
+}
+.weather_icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+.weather_icon img{
+    width: 150px;
+    height: 150px;
+}

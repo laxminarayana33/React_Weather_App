@@ -1,0 +1,40 @@
+.side_menu_container{
+    margin: 5px;
+    padding: 5px;
+    align-items: center;
+    color: white;
+}
+.side_menu_card{
+    height: 850px;
+    width: 80px;
+    margin: 40px;
+    background-color: transparent;
+    border: 1px solid lightgray;
+    border-radius: 35px;
+    box-shadow: 1px 1px 3px white;
+    background-color: rgb(32 43 59);
+}
+.logo_section{
+    text-align: center;
+    margin: 20px 5px;
+}
+.logo_icon{
+    width: 30px;
+    height: 30px;
+}
+.menu_items{
+    padding: 0;
+    text-align: center;
+    margin-top: 50px;
+}
+.menu_list_item{
+    list-style: none;
+    padding-top: 15px;
+}
+.menu_icons{
+    width: 28px;
+    height: 28px;
+}
+.menu_list_item p{
+    font-size: 10px;
+}
